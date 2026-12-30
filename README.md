@@ -14,20 +14,6 @@
 
 ---
 
-### Tech Stack
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,fastapi,react,nextjs,postgres,mysql,mongodb,aws,git,linux&theme=dark&perline=7" alt="Core Tech Stack" />
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/YOLOv8-161b22?style=flat-square&logo=yolo&logoColor=00FFFF" alt="YOLOv8" />
-
-</div>
-
----
-
 ### Stats & Activity
 
 <div align="center">
