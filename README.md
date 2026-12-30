@@ -1,19 +1,3 @@
-<div align="center">
-
-  <h1>Pranab Rai</h1>
-
-
-  <br/><br/>
-
-  <!-- Connect Badges -->
-  <p align="center">
-    <a href="https://pranabrai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/pranabrai"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:pranabrai407@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f85149" alt="Email" /></a>
-  </p>
-
-</div>
-
----
-
 ### Stats & Activity
 
 <div align="center">
