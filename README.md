@@ -1,50 +1,47 @@
-<h1 align="center">Hi 👋, I'm Pranab Rai</h1>
+<div align="center">
+
+  <h1>Pranab Rai</h1>
+
+
+  <br/><br/>
+
+  <!-- Connect Badges -->
+  <p align="center">
+    <a href="https://pranabrai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/pranabrai"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:pranabrai407@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f85149" alt="Email" /></a>
+  </p>
+
+</div>
 
 ---
 
-## 🛠 Technical Arsenal
+### Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,fastapi,react,nextjs,postgres,mysql,mongodb,aws,git,linux" alt="tech-icons" />
-</p>
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="tensorflow" />
-  <img src="https://img.shields.io/badge/OpenCV-27338e?style=flat&logo=opencv&logoColor=white" alt="opencv" />
-  <img src="https://img.shields.io/badge/scikit--learn-0277BD?style=flat&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat&logo=yolo&logoColor=black" />
-</p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,nodejs,fastapi,react,nextjs,postgres,mysql,mongodb,aws,git,linux&theme=dark&perline=7" alt="Core Tech Stack" />
 
----
+  <br/><br/>
 
-## 📈 Stats & Activity  
+  <img src="https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/YOLOv8-161b22?style=flat-square&logo=yolo&logoColor=00FFFF" alt="YOLOv8" />
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PRANABraight&theme=default" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PRANABraight&theme=default" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PRANABraight&theme=default" /> 
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PRANABraight&theme=default" />
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=PRANABraight&hide_border=true&theme=default" alt="GitHub Streak" />
-  </a>
-</p>
-
-
+</div>
 
 ---
 
-## 🤝 Connect & Reach Out  
+### Stats & Activity
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/pranabrai" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://pranabrai.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-4A00E0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:pranabrai407@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Primary Email" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PRANABraight&theme=github_dark" width="96%" alt="Profile Details" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PRANABraight&theme=github_dark" width="47%" alt="Repos per Language" />&nbsp;&nbsp;<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PRANABraight&theme=github_dark" width="47%" alt="Most Commit Language" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PRANABraight&theme=github_dark" width="47%" alt="GitHub Stats" />&nbsp;&nbsp;<img src="https://github-readme-streak-stats.herokuapp.com?user=PRANABraight&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=ffffff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e" width="47%" alt="GitHub Streak" />
+</div>
